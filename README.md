@@ -36,3 +36,5 @@ I enjoy working across frontend and backend technologies, exploring database sys
 - **LinkedIn:** https://www.linkedin.com/in/androuse-alberto-826a68390/
 - **GitHub:** https://github.com/albertoa210
 - **Email:** proandrouse@gmail.com
+
+Built with ❤️ and passion
